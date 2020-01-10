@@ -14,9 +14,14 @@ scrape app では、スクレイピング実行の前に、タスクの統合を
 
 #アプリケーション概要
 
-##registration
+*registration
 
 
-##scrape
+*scrape
 
 #TODO
+
+* ログインページ
+* ユーザ登録
+* 指定されたインターバルでの実行
+* CSV ダウンロード
